@@ -1,0 +1,14 @@
+# Dépendances
+node_modules/
+
+# Secrets et configurations privées
+.env
+.env.local
+.env.production
+
+# Journaux
+*.log
+
+# Fichiers temporaires
+.cache/
+tmp/
